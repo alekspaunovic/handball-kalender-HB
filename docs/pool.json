@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T03:28:33.095872+00:00",
+  "generated": "2026-12-09T20:16:13.068854+00:00",
   "teams": [
     {
       "key": "m1",
@@ -1442,12 +1442,12 @@
       "team_key": "m1",
       "own_team": true,
       "type": "training",
-      "summary": "Training 1. Herren",
+      "summary": "ABGESAGT Training 1. Herren",
       "dtstart": "2026-12-09T20:25:00+01:00",
       "dtend": "2026-12-09T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
-      "cancelled": false
+      "cancelled": true
     },
     {
       "uid": "tbw-m1-training-77868556",
