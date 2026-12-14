@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T12:29:16.388669+00:00",
+  "generated": "2026-12-14T07:30:29.045465+00:00",
   "teams": [
     {
       "key": "m1",
@@ -1814,6 +1814,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-1-damen-spiel-392857",
+      "team": "1. Damen",
+      "team_key": "1-damen",
+      "own_team": false,
+      "type": "spiele",
+      "summary": "1. Damen Heim 1. FSV Mainz 05 II",
+      "dtstart": "2027-01-24T15:00:00+01:00",
+      "dtend": "2027-01-24T16:30:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-m1-training-77868651",
       "team": "1. Herren",
       "team_key": "m1",
@@ -2095,19 +2108,6 @@
       "summary": "Training 1. Herren",
       "dtstart": "2027-02-22T20:25:00+01:00",
       "dtend": "2027-02-22T22:00:00+01:00",
-      "all_day": false,
-      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
-      "cancelled": false
-    },
-    {
-      "uid": "tbw-1-damen-spiel-392857",
-      "team": "1. Damen",
-      "team_key": "1-damen",
-      "own_team": false,
-      "type": "spiele",
-      "summary": "1. Damen Heim 1. FSV Mainz 05 II",
-      "dtstart": "2027-02-23T20:00:00+01:00",
-      "dtend": "2027-02-23T21:30:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
