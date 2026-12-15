@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T07:30:29.045465+00:00",
+  "generated": "2026-12-15T09:47:00.882477+00:00",
   "teams": [
     {
       "key": "m1",
@@ -1819,11 +1819,11 @@
       "team_key": "1-damen",
       "own_team": false,
       "type": "spiele",
-      "summary": "1. Damen Heim 1. FSV Mainz 05 II",
+      "summary": "1. Damen Auswärts 1. FSV Mainz 05 II",
       "dtstart": "2027-01-24T15:00:00+01:00",
       "dtend": "2027-01-24T16:30:00+01:00",
       "all_day": false,
-      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "location": "Gymnasium Mz-Oberstadt, Hechtsheimer Straße 29, 55131 Mainz, Deutschland",
       "cancelled": false
     },
     {
