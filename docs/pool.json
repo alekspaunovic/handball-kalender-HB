@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:43:31.769277+00:00",
+  "generated": "2026-12-16T16:52:42.334572+00:00",
   "teams": [
     {
       "key": "m1",
@@ -1547,8 +1547,8 @@
       "own_team": true,
       "type": "spiele",
       "summary": "1. Herren Auswärts SG Langenfeld II",
-      "dtstart": "2026-12-19T17:00:00+01:00",
-      "dtend": "2026-12-19T18:30:00+01:00",
+      "dtstart": "2026-12-19T15:00:00+01:00",
+      "dtend": "2026-12-19T16:30:00+01:00",
       "all_day": false,
       "location": "Konrad-Adenauer-Gym Langenfeld Alt, Lindberghstrasse, 40764 Langenfeld, Deutschland",
       "cancelled": false
